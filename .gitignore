@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temp files
+*.tmp
+*.bak
+
+# Flutter build files
+flatsplit_flutter/build/
+flatsplit_flutter/.dart_tool/
+flatsplit_flutter/.flutter-plugins
+flatsplit_flutter/.flutter-plugins-dependencies
+flatsplit_flutter/.packages
+flatsplit_flutter/pubspec.lock
+
+# APK (released separately)
+*.apk
+*.aab
